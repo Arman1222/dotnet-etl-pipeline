@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EtlPipeline.App/EtlPipeline.App.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EtlPipeline.Tests/EtlPipeline.Tests.csproj" />
+  </Folder>
+</Solution>
