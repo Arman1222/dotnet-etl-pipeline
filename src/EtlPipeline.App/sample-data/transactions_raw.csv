@@ -1,0 +1,7 @@
+TransactionId,CustomerEmail,AccountNumber,Amount,Currency,TransactionDate,SourceSystem
+tx-1001,budi.santoso@example.com,1234567890,1500000,idr,2026-12-01T08:30:00Z,core_banking
+ tx-1002 ,siti.aminah@example.com,9876543210,2750000.50,IDR,2026-12-01T09:15:00Z,los_credit
+tx-1001,budi.santoso@example.com,1234567890,1500000,IDR,2026-12-01T08:30:00Z,core_banking
+tx-1003,invalid-email,5555444433,900000,IDR,2026-12-01T10:00:00Z,mobile_app
+tx-1004,andi.wijaya@example.com,4444333322,-50000,IDR,2026-12-01T10:30:00Z,mobile_app
+tx-1005,dewi.lestari@example.com,1122334455,3200000,,2026-12-01T11:00:00Z,dealer_portal
